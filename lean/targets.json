@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-125423-F2A0-GordonGameUniqueWinningOpeningsAtOrdersTenAndTwelve",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "85ecfc6720e0ed11036dec41d2492cb0a2b38337f4f456cc7a5fc399d5cc4bde",
+      "source": {
+        "revision": "3b90db0f8ff0838db22001f71b0000213e24a88f",
+        "path": "README.md",
+        "sha256": "519c00613d1f94a58fc5ec963baa376004599e2407171b77aaa71279c9afd3bb",
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 7, Section 5.2, first bullet on affine replies",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "In the cyclic groups of orders $10$ and $12$, White has exactly one winning opening. The opening is the involution, respectively step $5$ and step $6$.",
+          "title": "Unique winning openings in the cyclic Gordon games of orders ten and twelve",
+          "value": "Determine the full set of winning first moves in two small cyclic groups."
+        },
+        "zh": {
+          "statement": "在十阶与十二阶循环群上，白方都恰有一个制胜首步，即相应的对合元，分别为步长 $5$ 和 $6$。",
+          "title": "十阶和十二阶循环 Gordon 游戏的唯一制胜首步",
+          "value": "确定两个小阶循环群上的完整制胜首步集合。"
+        }
+      }
+    }
+  }
 }
