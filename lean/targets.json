@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "85ecfc6720e0ed11036dec41d2492cb0a2b38337f4f456cc7a5fc399d5cc4bde",
-      "source": {
-        "revision": "3b90db0f8ff0838db22001f71b0000213e24a88f",
-        "path": "README.md",
-        "sha256": "519c00613d1f94a58fc5ec963baa376004599e2407171b77aaa71279c9afd3bb",
-        "authors": [
-          "Tong Niu"
-        ],
-        "locator": "Page 7, Section 5.2, first bullet on affine replies",
-        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "In the cyclic groups of orders $10$ and $12$, White has exactly one winning opening. The opening is the involution, respectively step $5$ and step $6$.",
@@ -35,7 +23,43 @@
           "title": "十阶和十二阶循环 Gordon 游戏的唯一制胜首步",
           "value": "确定两个小阶循环群上的完整制胜首步集合。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The zero step is illegal. Every other residue is evaluated as an opening.",
+        "correspondence": {
+          "conclusion": "In the cyclic groups of orders $10$ and $12$, White has exactly one winning opening. The opening is the involution, respectively step $5$ and step $6$.",
+          "correspondence": "Each residue wins exactly when it is the unique involution identified in the first bullet.",
+          "definitions": "A winning opening must be legal and leave Black without a winning strategy.",
+          "hypotheses": "White starts at the zero residue in a cyclic group. Each step and arrival position may occur at most once.",
+          "reviewer": "site-review-RdJwufnWMoC3G5-Jy9DFaaiVfo-FHw5Ptzj6biDl3a4",
+          "scope": "Page 7, Section 5.2, first bullet on affine replies",
+          "source_statement": "the involution and nothing else"
+        },
+        "dependencies": "Lean and Mathlib finite sets, finite types and natural number arithmetic.",
+        "domains": "Finite groups represented by tables or explicit finite operations. Cyclic groups are additive residue groups.",
+        "evidence": {
+          "audit_sha256": "d7fc04ae9243ecddb3ece7fa6751327a3373c43e7e72f882d6c7a80797bb4250",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9f6d1d843ab60c0959b1ed8f67adae03282f34b15a1d18cb87fba008ee385782"
+        },
+        "nonvacuity": "Step five in the group of order ten and step six in the group of order twelve are legal first moves.",
+        "preparer": "site-publication-3b90db0f8ff0838db22001f71b0000213e24a88f",
+        "reviewer": "site-review-RdJwufnWMoC3G5-Jy9DFaaiVfo-FHw5Ptzj6biDl3a4",
+        "source_sha256": "519c00613d1f94a58fc5ec963baa376004599e2407171b77aaa71279c9afd3bb",
+        "target_digest": "85ecfc6720e0ed11036dec41d2492cb0a2b38337f4f456cc7a5fc399d5cc4bde"
+      },
+      "source": {
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 7, Section 5.2, first bullet on affine replies",
+        "path": "README.md",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026.",
+        "revision": "3b90db0f8ff0838db22001f71b0000213e24a88f",
+        "sha256": "519c00613d1f94a58fc5ec963baa376004599e2407171b77aaa71279c9afd3bb"
+      },
+      "state": "ready",
+      "target_digest": "85ecfc6720e0ed11036dec41d2492cb0a2b38337f4f456cc7a5fc399d5cc4bde"
     }
   }
 }
