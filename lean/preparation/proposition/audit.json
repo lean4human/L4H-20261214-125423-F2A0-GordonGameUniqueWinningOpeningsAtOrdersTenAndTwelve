@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零步重复起点，不合规则。两指定步分别模十和十二自反。",
+      "clause": "source-claim",
+      "conclusion": "十阶唯一保胜步为五，十二阶唯一保胜步为六。",
+      "definitions": "白方从零出发，非零首步加入已访问及已用集合。",
+      "dependencies": "独立递归枚举两组全部非零首步，按已用步与访问点过滤续行。",
+      "hypotheses": "首步保胜要求对手无制胜策略，不能只检查首步合法性。",
+      "nonvacuity": "两个首步都非零，分别加两次都回到单位元。",
+      "quantifiers": "十阶和十二阶分别检验每个剩余类，要求充要关系。",
+      "scope_and_credit": "第七页第五节第二小节首个项目中的两项结论现已单列。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9f6d1d843ab60c0959b1ed8f67adae03282f34b15a1d18cb87fba008ee385782",
+  "repository": "lean4human/L4H-20261214-125423-F2A0-GordonGameUniqueWinningOpeningsAtOrdersTenAndTwelve",
+  "reviewer_operation": "site-review-RdJwufnWMoC3G5-Jy9DFaaiVfo-FHw5Ptzj6biDl3a4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "十阶和十二阶分别检验每个剩余类，要求充要关系。白方从零出发，非零首步加入已访问及已用集合。首步保胜要求对手无制胜策略，不能只检查首步合法性。十阶唯一保胜步为五，十二阶唯一保胜步为六。零步重复起点，不合规则。两指定步分别模十和十二自反。两个首步都非零，分别加两次都回到单位元。独立递归枚举两组全部非零首步，按已用步与访问点过滤续行。第七页第五节第二小节首个项目中的两项结论现已单列。",
+  "source_digest": "519c00613d1f94a58fc5ec963baa376004599e2407171b77aaa71279c9afd3bb",
+  "target_id": "proposition"
+}
